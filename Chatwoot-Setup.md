@@ -32,8 +32,12 @@ These enable **capturing agent self-sent messages** (messages an agent sends dir
 Add the bridge admin dashboard as a Chatwoot **Dashboard App** with iframe URL:
 
 ```
-${PUBLIC_BASE_URL}/admin/?token=<ADMIN_TOKEN>
+${PUBLIC_BASE_URL}/admin/
 ```
+
+The dashboard uses the admin account created during first-run setup, not a URL token.
+
+<img src="images/admin-preview/settings-desktop.png" alt="Webhook URLs in admin settings" width="760">
 
 ## How threads map
 

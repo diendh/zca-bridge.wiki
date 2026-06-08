@@ -14,6 +14,19 @@
 - [[Chatwoot-Setup]] — wire Chatwoot to the bridge
 - [[Troubleshooting]] — FAQ and common fixes
 
+## Screenshots
+
+The admin console at `/admin/` handles first-run setup, account management, settings, webhook URLs,
+and logs.
+
+| First-run setup | Dashboard |
+| --- | --- |
+| <img src="images/admin-preview/first-run-setup.png" alt="First-run admin setup" width="420"> | <img src="images/admin-preview/dashboard-desktop.png" alt="Zalo account dashboard" width="420"> |
+
+| Settings | Logs | Mobile |
+| --- | --- | --- |
+| <img src="images/admin-preview/settings-desktop.png" alt="Settings screen" width="300"> | <img src="images/admin-preview/logs-desktop.png" alt="Logs screen" width="300"> | <img src="images/admin-preview/dashboard-mobile.png" alt="Mobile dashboard" width="180"> |
+
 ## ⚠️ Risk
 
 Personal accounts use the **unofficial** `zca-js` library. Because it automates a real user session, the account **may be restricted, locked, or permanently banned**. Use a **secondary/test account**, never a critical or business-primary one. **Official Accounts (OA)** use the **official Zalo API** and are **exempt** from this risk.

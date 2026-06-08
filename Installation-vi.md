@@ -51,6 +51,15 @@ npm ci && npm run build && npm start
 
 Cách này tự động chạy migration và lắng nghe trên `$PORT` (mặc định `4000`).
 
+## Admin UI lần đầu
+
+Mở `PUBLIC_BASE_URL/admin/` hoặc `http://localhost:4000/admin/` sau khi bridge chạy. Lần truy cập đầu
+tiên dùng để tạo tài khoản admin; các lần sau sẽ vào dashboard quản lý tài khoản.
+
+| Setup lần đầu | Dashboard tài khoản |
+| --- | --- |
+| <img src="images/admin-preview/first-run-setup.png" alt="Màn hình tạo tài khoản admin lần đầu" width="420"> | <img src="images/admin-preview/dashboard-desktop.png" alt="Dashboard tài khoản sau khi đăng nhập" width="420"> |
+
 ## Các bước tiếp theo
 
 Sau khi cài đặt, tiếp tục với:

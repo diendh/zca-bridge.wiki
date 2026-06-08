@@ -51,6 +51,15 @@ npm ci && npm run build && npm start
 
 This auto-runs migrations and listens on `$PORT` (default `4000`).
 
+## First-run admin UI
+
+Open `PUBLIC_BASE_URL/admin/` or `http://localhost:4000/admin/` after the bridge starts. The first
+visit creates the admin account; later visits show the account dashboard.
+
+| First-run setup | Account dashboard |
+| --- | --- |
+| <img src="images/admin-preview/first-run-setup.png" alt="First-run admin setup" width="420"> | <img src="images/admin-preview/dashboard-desktop.png" alt="Account dashboard after login" width="420"> |
+
 ## Next steps
 
 After installing, continue with:

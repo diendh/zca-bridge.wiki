@@ -37,13 +37,11 @@ Oversized media is served via `/media/:token` links. Check:
 
 ## Admin dashboard returns 401 / 403
 
-Include the token in the URL:
+Open `${PUBLIC_BASE_URL}/admin/` and sign in with the admin account created during first-run setup.
+If login still fails, confirm the browser accepts the `sid` cookie for `/admin/`, `CREDENTIALS_KEY`
+has not changed unexpectedly, and HTTPS/reverse-proxy headers are configured consistently.
 
-```
-${PUBLIC_BASE_URL}/admin/?token=<ADMIN_TOKEN>
-```
-
-The Dashboard App iframe URL must also include `?token=<ADMIN_TOKEN>`.
+<img src="images/admin-preview/first-run-setup.png" alt="First-run admin account setup" width="520">
 
 ## Database migrations
 

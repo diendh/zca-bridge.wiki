@@ -32,8 +32,12 @@ Các giá trị này cho phép **bắt các tin nhắn agent tự gửi** (các 
 Thêm admin dashboard của bridge như một **Dashboard App** của Chatwoot với iframe URL:
 
 ```
-${PUBLIC_BASE_URL}/admin/?token=<ADMIN_TOKEN>
+${PUBLIC_BASE_URL}/admin/
 ```
+
+Dashboard dùng tài khoản admin tạo ở lần setup đầu tiên, không dùng token trên URL.
+
+<img src="images/admin-preview/settings-desktop.png" alt="Webhook URL trong màn hình cấu hình admin" width="760">
 
 ## Cách ánh xạ thread
 

@@ -37,13 +37,11 @@ Media quá lớn được phục vụ qua link `/media/:token`. Hãy kiểm tra:
 
 ## Admin dashboard trả về 401 / 403
 
-Hãy bao gồm token trong URL:
+Mở `${PUBLIC_BASE_URL}/admin/` và đăng nhập bằng tài khoản admin đã tạo ở lần setup đầu tiên. Nếu vẫn
+lỗi, kiểm tra trình duyệt có nhận cookie `sid` cho `/admin/`, `CREDENTIALS_KEY` không bị đổi ngoài ý
+muốn, và cấu hình HTTPS/reverse proxy nhất quán.
 
-```
-${PUBLIC_BASE_URL}/admin/?token=<ADMIN_TOKEN>
-```
-
-URL iframe của Dashboard App cũng phải bao gồm `?token=<ADMIN_TOKEN>`.
+<img src="images/admin-preview/first-run-setup.png" alt="Màn hình tạo tài khoản admin lần đầu" width="520">
 
 ## Database migration
 
